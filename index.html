@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dijkstra Algorithm Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🚀 Dijkstra Algorithm Visualizer</h1>
+        <p>Single Source Shortest Path Algorithm</p>
+    </header>
+
+
+    <div class="container">
+
+
+        <!-- Controls Section -->
+
+        <div class="card">
+
+            <h2>Graph Input</h2>
+
+            <label>
+                Number of Vertices:
+            </label>
+
+            <input 
+                type="number" 
+                id="vertices"
+                value="6"
+                min="2"
+            >
+
+
+            <h3>Edges</h3>
+
+            <textarea 
+                id="edges"
+                placeholder="Example:
+0 2 1
+2 1 2
+1 3 1
+3 4 3
+4 5 2">
+            </textarea>
+
+
+            <label>
+                Source Vertex:
+            </label>
+
+            <input 
+                type="number"
+                id="source"
+                value="0"
+            >
+
+
+            <button onclick="runDijkstra()">
+                ▶ Run Dijkstra
+            </button>
+
+            <button onclick="clearGraph()">
+                Reset
+            </button>
+
+
+        </div>
+
+
+
+        <!-- Graph Visualization -->
+
+
+        <div class="card">
+
+            <h2>Graph Visualization</h2>
+
+            <div id="graph">
+
+                <div class="node" id="node0">0</div>
+                <div class="node" id="node1">1</div>
+                <div class="node" id="node2">2</div>
+                <div class="node" id="node3">3</div>
+                <div class="node" id="node4">4</div>
+                <div class="node" id="node5">5</div>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- Algorithm Steps -->
+
+
+        <div class="card">
+
+
+            <h2>Algorithm Execution</h2>
+
+            <div id="steps">
+
+                Waiting to start Dijkstra...
+
+            </div>
+
+
+        </div>
+
+
+
+
+        <!-- Result Table -->
+
+
+        <div class="card">
+
+
+            <h2>
+                Shortest Paths From Source
+            </h2>
+
+
+            <table>
+
+
+                <thead>
+
+                    <tr>
+                        <th>Vertex</th>
+                        <th>Distance</th>
+                        <th>Path</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="result">
+
+                    <tr>
+                        <td colspan="3">
+                            Run algorithm to see result
+                        </td>
+                    </tr>
+
+
+                </tbody>
+
+
+            </table>
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
